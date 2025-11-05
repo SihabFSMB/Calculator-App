@@ -1,0 +1,4 @@
+#Qt build folder
+build*/
+#Qt creator settings
+*.qtcreator
